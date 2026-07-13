@@ -7,8 +7,8 @@
     <ProjectGuid>{A064258F-E21A-4C4E-9AE0-E990C1E75603}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>BD.Standard.KY.ReportServicePlugIn48</RootNamespace>
-    <AssemblyName>BD.Standard.KY.ReportServicePlugIn48</AssemblyName>
+    <RootNamespace>BD.Standard.KY.ReportServicePlugInx2</RootNamespace>
+    <AssemblyName>BD.Standard.KY.ReportServicePlugInx2</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <Deterministic>true</Deterministic>
@@ -104,6 +104,7 @@
   <ItemGroup>
     <Compile Include="inventory\BillPluginOne.cs" />
     <Compile Include="inventory\BillPluginTwo.cs" />
+    <Compile Include="purchase\PurRequisitionRun.cs" />
     <Compile Include="salesBill\SaleOrderReportPlugIn.cs" />
     <Compile Include="salesBill\PurInquiryOperationSave.cs" />
     <Compile Include="utils\Logger.cs" />
